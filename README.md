@@ -7,8 +7,18 @@ Passionate about Software Development , Problem Solving , Full Stack Development
 ---
 ## 👩‍💻 About Me
 
-* 🎓 Computer Science Engineering Student passionate about software development.
-* 💡 Interested in Full Stack Development, Data Structures & Algorithms, and Backend Engineering.
+🎓 Computer Science Engineering Student passionate about building real-world applications.
+
+💻 Interested in Full Stack Development, Backend Engineering, and Data Structures & Algorithms.
+
+☁️ Cloud Enthusiast interested in Cloud Computing, AWS, and scalable cloud-based solutions.
+
+🚀 Exploring System Design, Microservices, and DevOps concepts.
+
+🧠 Continuously learning new technologies and improving my problem-solving skills.
+
+🏅 AWS Certified Cloud Practitioner.
+
 ---
 
 ## 🚀 Tech Stack
