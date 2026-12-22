@@ -45,6 +45,12 @@ alt="GitHub Streak"
 />
 </p>
 
+<h2 align="center">📊 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6366f1/bhavithra0304" alt="Contribution Chart" width="100%"/>
+</p>
+
 ---
 
 ## 📫 Connect With Me
