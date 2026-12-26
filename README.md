@@ -13,8 +13,6 @@
 
 🚀 Exploring System Design, Microservices, and DevOps concepts.
 
-🧠 Continuously learning new technologies and improving my problem-solving skills.
-
 🏅 AWS Certified Cloud Practitioner.
 
 ---
